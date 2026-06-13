@@ -1,0 +1,45 @@
+1. React Router + Protected Route
+What is React Router?
+
+	React Router is used to move between pages in React like:
+	Login → Register → Dashboard
+	without refreshing the page.
+
+What is Protected Route?
+
+Protected Route means:
+ 	Only logged-in users can open some pages (like Dashboard)
+	 If not logged in, user is sent to Login page.
+
+
+
+2. Axios vs Fetch
+Fetch:
+Built-in in browser
+More code needed
+Axios:
+External library
+Easy and clean
+Handles data automatically
+ Why I used Axios?
+
+	I used Axios because:
+
+	Simple to write
+	Less code
+	Easy to handle API response
+
+
+3. How does your React app know if the user is logged in?
+
+Answer:
+
+My React app knows the user is logged in by checking data stored in the browser’s localStorage.
+
+When the user logs in successfully, the backend verifies the credentials and the frontend stores a small piece of user information in localStorage to remember the login state.
+
+Whenever the user opens the app or navigates between pages, React checks this stored data. If the data exists, the user is considered logged in. If it does not exist, the user is treated as not logged in.
+
+This same stored login information is also used by components like the Navbar to decide what options to show, such as Dashboard and Logout for logged-in users, or Login and Register for new users.
+
+In short: localStorage is used to track and maintain the login state across the entire React application.

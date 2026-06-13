@@ -1,0 +1,19 @@
+🔹 Title
+
+Job Application Tracker Web Application
+
+🔹 Overview
+
+This project is a Job Application Tracker web application that helps users manage their job applications in one place. Users can register, log in, and store details of jobs they have applied for. They can also view all applications, update the status of each application, and delete records when needed. The main goal of this project is to make job searching and tracking simple and organized.
+
+🔹 Technologies Used
+
+This project is developed using React for the frontend to create a smooth and interactive user interface. Flask is used for the backend to handle API requests and business logic. MySQL is used as the database to store user details and job application data. Axios is used in React to connect the frontend with the backend APIs. React Router is used for navigation between pages.
+
+🔹 Project Usefulness
+
+This project is useful for students and job seekers to keep track of all their job applications in one place. It helps users avoid confusion by organizing applied jobs, interview status, and updates. Instead of using notes or spreadsheets, users can manage everything through this simple web application.
+
+🔹 Conclusion
+
+In conclusion, this Job Application Tracker project successfully demonstrates the working of a full-stack web application using React, Flask, and MySQL. It includes important features like user authentication and CRUD operations. This project also helped in understanding how frontend and backend communicate and how real-world applications are built.

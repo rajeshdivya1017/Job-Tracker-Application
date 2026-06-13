@@ -1,0 +1,89 @@
+.body {
+  font-family: Arial;
+  background: #f4f6f9;
+  margin: 0;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  gap: 15px;
+  background: #222;
+  padding: 10px;
+}
+
+.navbar a, .navbar button {
+  color: white;
+  text-decoration: none;
+  background: transparent;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+.click {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.click:hover {
+  transform: scale(1.05);
+  background: #e9f2ff;
+}
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: white;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+/* STATUS COLORS */
+
+.Applied {
+  background: blue;
+}
+
+.Shortlisted {
+  background: orange;
+}
+
+.Interview-Scheduled {
+  background: purple;
+}
+
+.Offer-Received {
+  background: green;
+}
+
+.Rejected {
+  background: red;
+}
